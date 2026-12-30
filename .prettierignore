@@ -1,0 +1,13 @@
+node_modules/
+docs/stitch_milocal_minimalist_mobile_ui/
+coverage/
+android/**/build/
+ios/Pods/
+ios/build/
+vendor/
+package-lock.json
+**/.gradle/
+**/.cxx/
+**/build/
+.git/
+.bundle/
