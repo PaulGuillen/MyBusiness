@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>04_Onboarding_Business_Light — MiLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-background': '#F7F7F7',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1A1A1A',
+        'light-surface-elevated': '#FFFFFF',
+        'light-surface-secondary': '#F0F0F0',
+        'light-primary': '#252525',
+        'light-primary-pressed': '#171717',
+        'light-primary-soft': '#EBEBEB',
+        'light-on-primary': '#FFFFFF',
+        'light-text-secondary': '#666666',
+        'light-text-disabled': '#A3A3A3',
+        'light-border': '#E5E5E5',
+        'light-border-active': '#404040',
+        'light-icon-primary': '#252525',
+        'light-icon-secondary': '#737373',
+        'light-selected-surface': '#F0F0F0',
+        'dark-background': '#121212',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#1C1C1C',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-elevated': '#262626',
+        'dark-surface-secondary': '#242424',
+        'dark-primary': '#F5F5F5',
+        'dark-primary-pressed': '#D4D4D4',
+        'dark-primary-soft': '#303030',
+        'dark-on-primary': '#171717',
+        'dark-text-secondary': '#A3A3A3',
+        'dark-text-disabled': '#737373',
+        'dark-border': '#333333',
+        'dark-border-active': '#D4D4D4',
+        'dark-icon-primary': '#F5F5F5',
+        'dark-icon-secondary': '#A3A3A3',
+        'dark-selected-surface': '#303030',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'heading': ['"Inter"', 'sans-serif'],
+        'subheading': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'button': ['"Inter"', 'sans-serif'],
+        'secondary': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['36px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'heading': ['30px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'subheading': ['22px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'body': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'button': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'secondary-action': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'caption': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'splash-reveal': '300ms',
+        'page-transition': '280ms',
+        'button-press': '120ms',
+      },
+      transitionDelay: {
+        'splash-reveal': '0ms',
+        'page-transition': '0ms',
+        'button-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'splash-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+        'button-press': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-light-background text-light-on-background antialiased">
+  <div class="min-h-[884px] w-full flex flex-col justify-between px-page-margin pt-10 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header (Omitir oculto en última pantalla, manteniendo posición del logotipo) -->
+    <header class="w-full flex items-center justify-between min-h-[48px]">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4OCA4OCIgZmlsbD0ibm9uZSI+CiAgPCEtLSBNaUxvY2FsIElzb3R5cGU6IE1pbmltYWxpc3QgZ2VvbWV0cmljIHN0b3JlZnJvbnQgZmFjYWRlIGludGVncmF0ZWQgd2l0aCBhIGxvY2F0aW9uIHBpbiB1c2luZyBuZWdhdGl2ZSBzcGFjZSAtLT4KICA8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTQ0IDZDMjQuMTE3NyA2IDggMjEuODQ5MiA4IDQxLjRDOCA1NC40ODIgMTcuNTQyNiA2Ni44NTQgMzEuMDIyOCA3NS44NzVMNDAuNDM2OCA4Mi4xNzVDNDIuNTk2NSA4My42MjAzIDQ1LjQwMzUgODMuNjIwMyA0Ny41NjMyIDgyLjE3NUw1Ni45NzcyIDc1Ljg3NUM3MC40NTc0IDY2Ljg1NCA4MCA1NC40ODIgODAgNDEuNEM4MCAyMS44NDkyIDYzLjg4MjMgNiA0NCA2Wk0yNSAyN0MyNSAyNC43OTA5IDI2Ljc5MDkgMjMgMjkgMjNINTlDNjEuMjA5MSAyMyA2MyAyNC43OTA5IDYzIDI3VjMxLjVDNjMgMzIuODgwNyA2MS44ODA3IDM0IDYwLjUgMzRIMjcuNUMyNi4xMTkzIDM0IDI1IDMyLjg4MDcgMjUgMzEuNVYyN1pNMjcgMzguNUMyNyAzNy42NzE2IDI3LjY3MTYgMzcgMjguNSAzN0g1OS41QzYwLjMyODQgMzcgNjEgMzcuNjcxNiA2MSAzOC41VjUyQzYxIDU0LjIwOTEgNTkuMjA5MSA1NiA1NyA1Nkg1MFY0NS41QzUwIDQzLjAxNDcgNDcuOTg1MyA0MSA0NS41IDQxSDQyLjVDNDAuMDE0NyA0MSAzOCA0My4wMTQ3IDM4IDQ1LjVWNTZIMzFDMjguNzkwOSA1NiAyNyA1NC4yMDkxIDI3IDUyVjM4LjVaIiBmaWxsPSIjMjUyNTI1Ii8+Cjwvc3ZnPgo=" alt="MiLocal" class="w-7 h-7">
+        <span data-design-text-token="button" class="font-button text-button text-light-primary">MiLocal</span>
+      </div>
+    </header>
+
+    <!-- Área de Ilustración -->
+    <section class="w-full flex-1 flex items-center justify-center py-gutter-md" aria-label="Ilustración editorial">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMzAwIiBmaWxsPSJub25lIj4KICA8IS0tIFN1YnRsZSBvcmdhbmljIGFic3RyYWN0IGJhY2tncm91bmQgc2hhcGUgLS0+CiAgPHBhdGggZD0iTTUyIDIwMEMzNCAxNjIgNDYgMTAyIDg4IDc4QzEzMCA1NCAxOTAgNjYgMjM4IDgyQzI4NiA5OCAzMDQgMTQ4IDI4MiAxOTJDMjYwIDIzNiA3MCAyMzggNTIgMjAwWiIgZmlsbD0iI0VCRUJFQiIvPgoKICA8IS0tIEdyb3VuZCBiYXNlbGluZSAtLT4KICA8bGluZSB4MT0iMjgiIHkxPSIyNDgiIHgyPSIzMTIiIHkyPSIyNDgiIHN0cm9rZT0iI0Q0RDRENCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgoKICA8IS0tIEVudHJlcHJlbmV1cidzIFN0b3JlZnJvbnQgKHJpZ2h0LWJhY2tncm91bmQpIC0tPgogIDxnPgogICAgPHJlY3QgeD0iMTYyIiB5PSIxMTQiIHdpZHRoPSIxMjgiIGhlaWdodD0iMTM0IiByeD0iNSIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNzUiLz4KICAgIDwhLS0gQXduaW5nIC0tPgogICAgPHBhdGggZD0iTTE1NiAxMTRIMjk2TDI5MCAxMzJIMTYyTDE1NiAxMTRaIiBmaWxsPSIjMjUyNTI1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPCEtLSBTdG9yZWZyb250IHdpbmRvdyAmIGRvb3IgLS0+CiAgICA8cmVjdCB4PSIxNzYiIHk9IjE0OCIgd2lkdGg9IjU0IiBoZWlnaHQ9IjU0IiByeD0iMyIgZmlsbD0iI0YwRjBGMCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPCEtLSBQcm9kdWN0IGRpc3BsYXkgaW5zaWRlIHdpbmRvdyAtLT4KICAgIDxyZWN0IHg9IjE4OCIgeT0iMTc2IiB3aWR0aD0iMTIiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS4yNSIvPgogICAgPHJlY3QgeD0iMjA2IiB5PSIxNzAiIHdpZHRoPSIxNCIgaGVpZ2h0PSIyMiIgcng9IjIiIGZpbGw9IiNFNUU1RTUiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjI1Ii8+CiAgICA8IS0tIERvb3IgLS0+CiAgICA8cmVjdCB4PSIyNDIiIHk9IjE0OCIgd2lkdGg9IjM0IiBoZWlnaHQ9IjEwMCIgcng9IjMiIGZpbGw9IiNFNUU1RTUiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxjaXJjbGUgY3g9IjI0OCIgY3k9IjE5OCIgcj0iMiIgZmlsbD0iIzI1MjUyNSIvPgogIDwvZz4KCiAgPCEtLSBHcm93dGggU3RhdGlzdGljcyBXaWRnZXQgKHRvcC1sZWZ0KSAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjQ0IiB5PSI2NCIgd2lkdGg9Ijg0IiBoZWlnaHQ9IjU2IiByeD0iOCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHBvbHlsaW5lIHBvaW50cz0iNTYsMTA0IDcyLDkyIDg2LDk4IDExMiw3NiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPGNpcmNsZSBjeD0iMTEyIiBjeT0iNzYiIHI9IjMiIGZpbGw9IiMyNTI1MjUiLz4KICAgIDxsaW5lIHgxPSI1NiIgeTE9IjExMiIgeDI9IjExNiIgeTI9IjExMiIgc3Ryb2tlPSIjRTVFNUU1IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgoKICA8IS0tIEN1c3RvbWVyIE1hbmFnZW1lbnQgLyBDb25maXJtZWQgT3JkZXIgUGlsbCAodG9wLXJpZ2h0KSAtLT4KICA8Zz4KICAgIDxyZWN0IHg9IjIxNiIgeT0iNTQiIHdpZHRoPSI4OCIgaGVpZ2h0PSIzNiIgcng9IjgiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxjaXJjbGUgY3g9IjIzMiIgY3k9IjcyIiByPSI3IiBmaWxsPSIjRTVFNUU1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS4yNSIvPgogICAgPGNpcmNsZSBjeD0iMjQyIiBjeT0iNzIiIHI9IjciIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjI1Ii8+CiAgICA8bGluZSB4MT0iMjU2IiB5MT0iNjgiIHgyPSIyOTAiIHkyPSI2OCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPGxpbmUgeDE9IjI1NiIgeTE9Ijc2IiB4Mj0iMjc4IiB5Mj0iNzYiIHN0cm9rZT0iI0EzQTNBMyIgc3Ryb2tlLXdpZHRoPSIxLjc1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8L2c+CgogIDwhLS0gQ29uZmlybWVkIE9yZGVyICYgQ2FsZW5kYXIgTWluaS1DaGlwIChsZWZ0LW1pZGRsZSkgLS0+CiAgPGc+CiAgICA8cmVjdCB4PSI0MCIgeT0iMTM4IiB3aWR0aD0iNjAiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iIzI1MjUyNSIvPgogICAgPHBhdGggZD0iTTUyIDE1Mkw1NSAxNTVMNjEgMTQ5IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8bGluZSB4MT0iNjgiIHkxPSIxNTIiIHgyPSI4OCIgeTI9IjE1MiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KCiAgPCEtLSBQcm90YWdvbmlzdCAoRW50cmVwcmVuZXVyKSBpbiBmcm9udCBvZiB0aGVpciBidXNpbmVzcyAtLT4KICA8Zz4KICAgIDwhLS0gTGVncyAtLT4KICAgIDxwYXRoIGQ9Ik0xMTggMTk2TDExNCAyNDYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xMTQgMjQ2SDEwNSIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTEzMiAxOTZMMTM4IDI0NiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTEzOCAyNDZIMTQ3IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8IS0tIFRvcnNvIC8gQXByb24gb3Igc3RydWN0dXJlZCBqYWNrZXQgLS0+CiAgICA8cGF0aCBkPSJNMTA4IDE0MkMxMDggMTMyIDExNiAxMjYgMTI2IDEyNkMxMzYgMTI2IDE0MiAxMzIgMTQyIDE0MkwxNDAgMTk4SDExMEwxMDggMTQyWiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxyZWN0IHg9IjExNCIgeT0iMTQ4IiB3aWR0aD0iMjIiIGhlaWdodD0iNDQiIHJ4PSIyIiBmaWxsPSIjRTVFNUU1Ii8+CiAgICA8cGF0aCBkPSJNMTA4IDE0MkMxMDggMTMyIDExNiAxMjYgMTI2IDEyNkMxMzYgMTI2IDE0MiAxMzIgMTQyIDE0MkwxNDAgMTk4SDExMEwxMDggMTQyWiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDwhLS0gSGVhZCAmIEhhaXIgLS0+CiAgICA8Y2lyY2xlIGN4PSIxMjYiIGN5PSIxMDgiIHI9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHBhdGggZD0iTTExNCAxMDZDMTE0IDk4IDEyMSA5MyAxMjkgOTRDMTM1IDk1IDEzOSAxMDAgMTM4IDEwNkMxMzMgMTAzIDEyMyAxMDIgMTE0IDEwNloiIGZpbGw9IiMyNTI1MjUiLz4KICAgIDwhLS0gQXJtIGhvbGRpbmcgcGhvbmUgLS0+CiAgICA8cGF0aCBkPSJNMTM2IDE0MkwxNTIgMTU4TDE2MiAxNTAiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDwhLS0gUGhvbmUgLS0+CiAgICA8cmVjdCB4PSIxNTkiIHk9IjEzNiIgd2lkdGg9IjEzIiBoZWlnaHQ9IjIxIiByeD0iMi41IiBmaWxsPSIjMjUyNTI1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cmVjdCB4PSIxNjEiIHk9IjEzOSIgd2lkdGg9IjkiIGhlaWdodD0iMTUiIHJ4PSIxIiBmaWxsPSIjRkZGRkZGIi8+CiAgPC9nPgo8L3N2Zz4K" alt="Persona emprendedora administrando su negocio desde su teléfono" class="w-full max-w-[340px] h-auto max-h-[320px] object-contain">
+    </section>
+
+    <!-- Contenido + Progreso + Área Inferior -->
+    <footer class="w-full flex flex-col items-center gap-gutter-lg">
+      <div class="w-full max-w-[320px] mx-auto text-center flex flex-col items-center gap-3">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="heading" class="font-heading text-heading text-light-on-background text-balance">Tu negocio, en tus manos</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body" class="font-body text-body text-light-text-secondary text-pretty">Administra tus productos, servicios, citas y clientes desde un solo lugar.</p>
+      </div>
+
+      <!-- Indicador de Progreso (Posición 3 activa) -->
+      <nav aria-label="Progreso del onboarding" class="flex items-center justify-center gap-gutter-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+        <span class="w-7 h-1.5 rounded-full bg-light-primary" aria-current="step"></span>
+      </nav>
+
+      <!-- Área Inferior -->
+      <div class="w-full flex flex-col items-center gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full h-[56px] px-gutter-lg rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-pressed active:bg-light-primary-pressed active:scale-[0.98] transition-transform transition-colors duration-button-press ease-button-press flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-border-active">
+          <span data-design-text-token="button" class="font-button text-button">Comenzar</span>
+          <i data-lucide="arrow-right" class="w-5 h-5 stroke-[2]" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="min-h-[48px] px-gutter-sm flex items-center justify-center bg-transparent text-light-text-secondary hover:text-light-on-background transition-colors duration-button-press">
+          <span data-design-text-token="secondary-action" class="font-secondary text-secondary-action">¿Ya tienes una cuenta? <strong class="font-semibold text-light-on-background">Inicia sesión</strong></span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

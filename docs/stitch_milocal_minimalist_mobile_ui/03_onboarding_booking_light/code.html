@@ -1,0 +1,158 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>03_Onboarding_Booking_Light — MiLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-background': '#F7F7F7',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1A1A1A',
+        'light-surface-elevated': '#FFFFFF',
+        'light-surface-secondary': '#F0F0F0',
+        'light-primary': '#252525',
+        'light-primary-pressed': '#171717',
+        'light-primary-soft': '#EBEBEB',
+        'light-on-primary': '#FFFFFF',
+        'light-text-secondary': '#666666',
+        'light-text-disabled': '#A3A3A3',
+        'light-border': '#E5E5E5',
+        'light-border-active': '#404040',
+        'light-icon-primary': '#252525',
+        'light-icon-secondary': '#737373',
+        'light-selected-surface': '#F0F0F0',
+        'dark-background': '#121212',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#1C1C1C',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-elevated': '#262626',
+        'dark-surface-secondary': '#242424',
+        'dark-primary': '#F5F5F5',
+        'dark-primary-pressed': '#D4D4D4',
+        'dark-primary-soft': '#303030',
+        'dark-on-primary': '#171717',
+        'dark-text-secondary': '#A3A3A3',
+        'dark-text-disabled': '#737373',
+        'dark-border': '#333333',
+        'dark-border-active': '#D4D4D4',
+        'dark-icon-primary': '#F5F5F5',
+        'dark-icon-secondary': '#A3A3A3',
+        'dark-selected-surface': '#303030',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'heading': ['"Inter"', 'sans-serif'],
+        'subheading': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'button': ['"Inter"', 'sans-serif'],
+        'secondary': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['36px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'heading': ['30px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'subheading': ['22px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'body': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'button': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'secondary-action': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'caption': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'splash-reveal': '300ms',
+        'page-transition': '280ms',
+        'button-press': '120ms',
+      },
+      transitionDelay: {
+        'splash-reveal': '0ms',
+        'page-transition': '0ms',
+        'button-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'splash-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+        'button-press': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-light-background text-light-on-background antialiased">
+  <div class="min-h-[884px] w-full flex flex-col justify-between px-page-margin pt-10 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="w-full flex items-center justify-between min-h-[48px]">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4OCA4OCIgZmlsbD0ibm9uZSI+CiAgPCEtLSBNaUxvY2FsIElzb3R5cGU6IE1pbmltYWxpc3QgZ2VvbWV0cmljIHN0b3JlZnJvbnQgZmFjYWRlIGludGVncmF0ZWQgd2l0aCBhIGxvY2F0aW9uIHBpbiB1c2luZyBuZWdhdGl2ZSBzcGFjZSAtLT4KICA8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTQ0IDZDMjQuMTE3NyA2IDggMjEuODQ5MiA4IDQxLjRDOCA1NC40ODIgMTcuNTQyNiA2Ni44NTQgMzEuMDIyOCA3NS44NzVMNDAuNDM2OCA4Mi4xNzVDNDIuNTk2NSA4My42MjAzIDQ1LjQwMzUgODMuNjIwMyA0Ny41NjMyIDgyLjE3NUw1Ni45NzcyIDc1Ljg3NUM3MC40NTc0IDY2Ljg1NCA4MCA1NC40ODIgODAgNDEuNEM4MCAyMS44NDkyIDYzLjg4MjMgNiA0NCA2Wk0yNSAyN0MyNSAyNC43OTA5IDI2Ljc5MDkgMjMgMjkgMjNINTlDNjEuMjA5MSAyMyA2MyAyNC43OTA5IDYzIDI3VjMxLjVDNjMgMzIuODgwNyA2MS44ODA3IDM0IDYwLjUgMzRIMjcuNUMyNi4xMTkzIDM0IDI1IDMyLjg4MDcgMjUgMzEuNVYyN1pNMjcgMzguNUMyNyAzNy42NzE2IDI3LjY3MTYgMzcgMjguNSAzN0g1OS41QzYwLjMyODQgMzcgNjEgMzcuNjcxNiA2MSAzOC41VjUyQzYxIDU0LjIwOTEgNTkuMjA5MSA1NiA1NyA1Nkg1MFY0NS41QzUwIDQzLjAxNDcgNDcuOTg1MyA0MSA0NS41IDQxSDQyLjVDNDAuMDE0NyA0MSAzOCA0My4wMTQ3IDM4IDQ1LjVWNTZIMzFDMjguNzkwOSA1NiAyNyA1NC4yMDkxIDI3IDUyVjM4LjVaIiBmaWxsPSIjMjUyNTI1Ii8+Cjwvc3ZnPgo=" alt="MiLocal" class="w-7 h-7">
+        <span data-design-text-token="button" class="font-button text-button text-light-primary">MiLocal</span>
+      </div>
+      <button data-component-id="button-skip" data-component-type="button" data-component-variant="tertiary" type="button" class="min-h-[48px] min-w-[48px] flex items-center justify-end bg-transparent text-light-text-secondary hover:text-light-on-background transition-colors duration-button-press">
+        <span data-design-text-token="secondary-action" class="font-secondary text-secondary-action">Omitir</span>
+      </button>
+    </header>
+
+    <!-- Área de Ilustración -->
+    <section class="w-full flex-1 flex items-center justify-center py-gutter-md" aria-label="Ilustración editorial">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMzAwIiBmaWxsPSJub25lIj4KICA8IS0tIFN1YnRsZSBvcmdhbmljIGFic3RyYWN0IGJhY2tncm91bmQgc2hhcGUgLS0+CiAgPHBhdGggZD0iTTU4IDIwNEMzOCAxNjggNTQgMTA4IDk0IDgyQzEzNCA1NiAxOTYgNTggMjQyIDc4QzI4OCA5OCAzMDIgMTUyIDI3NiAxOTRDMjUwIDIzNiA3OCAyNDAgNTggMjA0WiIgZmlsbD0iI0VCRUJFQiIvPgoKICA8IS0tIEdyb3VuZCBiYXNlbGluZSAtLT4KICA8bGluZSB4MT0iMzQiIHkxPSIyNDgiIHgyPSIzMDYiIHkyPSIyNDgiIHN0cm9rZT0iI0Q0RDRENCIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgoKICA8IS0tIENhbGVuZGFyIHdpdGggc2VsZWN0ZWQgZGF0ZSAobGVmdC10b3ApIC0tPgogIDxnPgogICAgPHJlY3QgeD0iNTIiIHk9IjcwIiB3aWR0aD0iNzYiIGhlaWdodD0iNzIiIHJ4PSI4IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS43NSIvPgogICAgPHBhdGggZD0iTTUyIDc4QzUyIDczLjU4MTcgNTUuNTgxNyA3MCA2MCA3MEgxMjBDMTI0LjQxOCA3MCAxMjggNzMuNTgxNyAxMjggNzhWODhINTJWNzhaIiBmaWxsPSIjMjUyNTI1Ii8+CiAgICA8bGluZSB4MT0iNzIiIHkxPSI2NCIgeDI9IjcyIiB5Mj0iNzQiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxsaW5lIHgxPSIxMDgiIHkxPSI2NCIgeDI9IjEwOCIgeTI9Ijc0IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8IS0tIENhbGVuZGFyIGdyaWQgZG90cyAmIHNlbGVjdGVkIGRhdGUgLS0+CiAgICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjEwMiIgcj0iMyIgZmlsbD0iI0Q0RDRENCIvPgogICAgPGNpcmNsZSBjeD0iODQiIGN5PSIxMDIiIHI9IjMiIGZpbGw9IiNENEQ0RDQiLz4KICAgIDxjaXJjbGUgY3g9IjEwMCIgY3k9IjEwMiIgcj0iMyIgZmlsbD0iI0Q0RDRENCIvPgogICAgPGNpcmNsZSBjeD0iMTE0IiBjeT0iMTAyIiByPSIzIiBmaWxsPSIjRDRENEQ0Ii8+CiAgICA8Y2lyY2xlIGN4PSI2OCIgY3k9IjEyMCIgcj0iMyIgZmlsbD0iI0Q0RDRENCIvPgogICAgPHJlY3QgeD0iNzciIHk9IjExMyIgd2lkdGg9IjE0IiBoZWlnaHQ9IjE0IiByeD0iNCIgZmlsbD0iIzI1MjUyNSIvPgogICAgPGNpcmNsZSBjeD0iMTAwIiBjeT0iMTIwIiByPSIzIiBmaWxsPSIjRDRENEQ0Ii8+CiAgICA8Y2lyY2xlIGN4PSIxMTQiIGN5PSIxMjAiIHI9IjMiIGZpbGw9IiNENEQ0RDQiLz4KICA8L2c+CgogIDwhLS0gQ2xvY2sgKHRvcC1yaWdodCkgLS0+CiAgPGc+CiAgICA8Y2lyY2xlIGN4PSIyNDgiIGN5PSI4OCIgcj0iMjQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjc1Ii8+CiAgICA8Y2lyY2xlIGN4PSIyNDgiIGN5PSI4OCIgcj0iMTgiIGZpbGw9IiNGN0Y3RjciLz4KICAgIDxwYXRoIGQ9Ik0yNDggNzdWODhMMjU2IDkzIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8Y2lyY2xlIGN4PSIyNDgiIGN5PSI4OCIgcj0iMi4yIiBmaWxsPSIjMjUyNTI1Ii8+CiAgPC9nPgoKICA8IS0tIFNob3BwaW5nIGJhZyAocmlnaHQtYm90dG9tKSAtLT4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0yMzAgMTY2SDI4MkwyODYgMjIwQzI4Ni4yIDIyMy4yIDI4My42IDIyNiAyODAuNCAyMjZIMjMxLjZDMjI4LjQgMjI2IDIyNS44IDIyMy4yIDIyNiAyMjBMMjMwIDE2NloiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjc1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMjQyIDE2NlYxNTZDMjQyIDE0OC4yNjggMjQ4LjI2OCAxNDIgMjU2IDE0MkMyNjMuNzMyIDE0MiAyNzAgMTQ4LjI2OCAyNzAgMTU2VjE2NiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNzUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPGxpbmUgeDE9IjI0MiIgeTE9IjE4NiIgeDI9IjI3MCIgeTI9IjE4NiIgc3Ryb2tlPSIjRTVFNUU1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPGxpbmUgeDE9IjI0NiIgeTE9IjE5NiIgeDI9IjI2NiIgeTI9IjE5NiIgc3Ryb2tlPSIjRTVFNUU1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDwvZz4KCiAgPCEtLSBDb25maXJtYXRpb24gY2hlY2ttYXJrIGJhZGdlICsgTm90aWZpY2F0aW9uIHBpbGwgLS0+CiAgPGc+CiAgICA8cmVjdCB4PSI2NiIgeT0iMTY0IiB3aWR0aD0iNjQiIGhlaWdodD0iMjgiIHJ4PSIxNCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPGNpcmNsZSBjeD0iODAiIGN5PSIxNzgiIHI9IjciIGZpbGw9IiMyNTI1MjUiLz4KICAgIDxwYXRoIGQ9Ik03NyAxNzhMNzkuMiAxODAuMkw4My41IDE3NS44IiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDxsaW5lIHgxPSI5NCIgeTE9IjE3NSIgeDI9IjExOCIgeTI9IjE3NSIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPGxpbmUgeDE9Ijk0IiB5MT0iMTgyIiB4Mj0iMTEwIiB5Mj0iMTgyIiBzdHJva2U9IiNBM0EzQTMiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPC9nPgoKICA8IS0tIFByb3RhZ29uaXN0IChzYW1lIGNoYXJhY3Rlcikgc3RhbmRpbmcgYW5kIGludGVyYWN0aW5nIHdpdGggcGhvbmUgLS0+CiAgPGc+CiAgICA8IS0tIExlZ3MgLS0+CiAgICA8cGF0aCBkPSJNMTY0IDE5NkwxNTggMjQ2IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMTU4IDI0NkgxNDkiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xNzggMTk2TDE4NCAyNDYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xODQgMjQ2SDE5MyIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPCEtLSBUb3JzbyAvIE1pbmltYWxpc3QgamFja2V0IC0tPgogICAgPHBhdGggZD0iTTE1MyAxNDJDMTUzIDEzMiAxNjEgMTI2IDE3MSAxMjZDMTgxIDEyNiAxODggMTMyIDE4OCAxNDJMMTg2IDE5OEgxNTZMMTUzIDE0MloiIGZpbGw9IiNFNUU1RTUiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8IS0tIEhlYWQgJiBIYWlyIC0tPgogICAgPGNpcmNsZSBjeD0iMTcxIiBjeT0iMTA4IiByPSIxMiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiLz4KICAgIDxwYXRoIGQ9Ik0xNTkgMTA2QzE1OSA5OCAxNjYgOTMgMTc0IDk0QzE4MCA5NSAxODQgMTAwIDE4MyAxMDZDMTc4IDEwMyAxNjggMTAyIDE1OSAxMDZaIiBmaWxsPSIjMjUyNTI1Ii8+CiAgICA8IS0tIEFybXMgaG9sZGluZyBwaG9uZSAtLT4KICAgIDxwYXRoIGQ9Ik0xNTYgMTQ0TDE0OCAxNjRMMTY0IDE2OCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTE4NSAxNDRMMTk0IDE2NEwxNzggMTY4IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8IS0tIFBob25lIC0tPgogICAgPHJlY3QgeD0iMTYzIiB5PSIxNTIiIHdpZHRoPSIxNiIgaGVpZ2h0PSIyNiIgcng9IjMiIGZpbGw9IiMyNTI1MjUiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICAgIDxyZWN0IHg9IjE2NS41IiB5PSIxNTUiIHdpZHRoPSIxMSIgaGVpZ2h0PSIyMCIgcng9IjEuNSIgZmlsbD0iI0ZGRkZGRiIvPgogICAgPHBhdGggZD0iTTE2OC41IDE2NUwxNzAuNSAxNjdMMTc0IDE2MyIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPC9nPgo8L3N2Zz4K" alt="Persona agendando citas y realizando pedidos desde su celular" class="w-full max-w-[340px] h-auto max-h-[320px] object-contain">
+    </section>
+
+    <!-- Contenido + Progreso + Área Inferior -->
+    <footer class="w-full flex flex-col items-center gap-gutter-lg">
+      <div class="w-full max-w-[320px] mx-auto text-center flex flex-col items-center gap-3">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="heading" class="font-heading text-heading text-light-on-background text-balance">Reserva y pide en segundos</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body" class="font-body text-body text-light-text-secondary text-pretty">Agenda tus citas, realiza pedidos y recibe recordatorios desde tu celular.</p>
+      </div>
+
+      <!-- Indicador de Progreso (Posición 2 activa) -->
+      <nav aria-label="Progreso del onboarding" class="flex items-center justify-center gap-gutter-sm">
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+        <span class="w-7 h-1.5 rounded-full bg-light-primary" aria-current="step"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+      </nav>
+
+      <!-- Área Inferior -->
+      <div class="w-full flex flex-col items-center gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full h-[56px] px-gutter-lg rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-pressed active:bg-light-primary-pressed active:scale-[0.98] transition-transform transition-colors duration-button-press ease-button-press flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-border-active">
+          <span data-design-text-token="button" class="font-button text-button">Continuar</span>
+          <i data-lucide="arrow-right" class="w-5 h-5 stroke-[2]" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="min-h-[48px] px-gutter-sm flex items-center justify-center bg-transparent text-light-text-secondary hover:text-light-on-background transition-colors duration-button-press">
+          <span data-design-text-token="secondary-action" class="font-secondary text-secondary-action">¿Ya tienes una cuenta? <strong class="font-semibold text-light-on-background">Inicia sesión</strong></span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>

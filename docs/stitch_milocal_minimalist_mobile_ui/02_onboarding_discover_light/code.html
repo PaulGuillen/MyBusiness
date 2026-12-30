@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>02_Onboarding_Discover_Light — MiLocal</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-background': '#F7F7F7',
+        'light-on-background': '#1A1A1A',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#1A1A1A',
+        'light-surface-elevated': '#FFFFFF',
+        'light-surface-secondary': '#F0F0F0',
+        'light-primary': '#252525',
+        'light-primary-pressed': '#171717',
+        'light-primary-soft': '#EBEBEB',
+        'light-on-primary': '#FFFFFF',
+        'light-text-secondary': '#666666',
+        'light-text-disabled': '#A3A3A3',
+        'light-border': '#E5E5E5',
+        'light-border-active': '#404040',
+        'light-icon-primary': '#252525',
+        'light-icon-secondary': '#737373',
+        'light-selected-surface': '#F0F0F0',
+        'dark-background': '#121212',
+        'dark-on-background': '#F5F5F5',
+        'dark-surface': '#1C1C1C',
+        'dark-on-surface': '#F5F5F5',
+        'dark-surface-elevated': '#262626',
+        'dark-surface-secondary': '#242424',
+        'dark-primary': '#F5F5F5',
+        'dark-primary-pressed': '#D4D4D4',
+        'dark-primary-soft': '#303030',
+        'dark-on-primary': '#171717',
+        'dark-text-secondary': '#A3A3A3',
+        'dark-text-disabled': '#737373',
+        'dark-border': '#333333',
+        'dark-border-active': '#D4D4D4',
+        'dark-icon-primary': '#F5F5F5',
+        'dark-icon-secondary': '#A3A3A3',
+        'dark-selected-surface': '#303030',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Inter"', 'sans-serif'],
+        'heading': ['"Inter"', 'sans-serif'],
+        'subheading': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'button': ['"Inter"', 'sans-serif'],
+        'secondary': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display': ['36px', { lineHeight: '44px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'heading': ['30px', { lineHeight: '38px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'subheading': ['22px', { lineHeight: '28px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'body': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'button': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'secondary-action': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'caption': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'splash-reveal': '300ms',
+        'page-transition': '280ms',
+        'button-press': '120ms',
+      },
+      transitionDelay: {
+        'splash-reveal': '0ms',
+        'page-transition': '0ms',
+        'button-press': '0ms',
+      },
+      transitionTimingFunction: {
+        'splash-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+        'page-transition': 'cubic-bezier(0.2, 0, 0, 1)',
+        'button-press': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-light-background text-light-on-background antialiased">
+  <div class="min-h-[884px] w-full flex flex-col justify-between px-page-margin pt-10 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="w-full flex items-center justify-between min-h-[48px]">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4OCA4OCIgZmlsbD0ibm9uZSI+CiAgPCEtLSBNaUxvY2FsIElzb3R5cGU6IE1pbmltYWxpc3QgZ2VvbWV0cmljIHN0b3JlZnJvbnQgZmFjYWRlIGludGVncmF0ZWQgd2l0aCBhIGxvY2F0aW9uIHBpbiB1c2luZyBuZWdhdGl2ZSBzcGFjZSAtLT4KICA8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGNsaXAtcnVsZT0iZXZlbm9kZCIgZD0iTTQ0IDZDMjQuMTE3NyA2IDggMjEuODQ5MiA4IDQxLjRDOCA1NC40ODIgMTcuNTQyNiA2Ni44NTQgMzEuMDIyOCA3NS44NzVMNDAuNDM2OCA4Mi4xNzVDNDIuNTk2NSA4My42MjAzIDQ1LjQwMzUgODMuNjIwMyA0Ny41NjMyIDgyLjE3NUw1Ni45NzcyIDc1Ljg3NUM3MC40NTc0IDY2Ljg1NCA4MCA1NC40ODIgODAgNDEuNEM4MCAyMS44NDkyIDYzLjg4MjMgNiA0NCA2Wk0yNSAyN0MyNSAyNC43OTA5IDI2Ljc5MDkgMjMgMjkgMjNINTlDNjEuMjA5MSAyMyA2MyAyNC43OTA5IDYzIDI3VjMxLjVDNjMgMzIuODgwNyA2MS44ODA3IDM0IDYwLjUgMzRIMjcuNUMyNi4xMTkzIDM0IDI1IDMyLjg4MDcgMjUgMzEuNVYyN1pNMjcgMzguNUMyNyAzNy42NzE2IDI3LjY3MTYgMzcgMjguNSAzN0g1OS41QzYwLjMyODQgMzcgNjEgMzcuNjcxNiA2MSAzOC41VjUyQzYxIDU0LjIwOTEgNTkuMjA5MSA1NiA1NyA1Nkg1MFY0NS41QzUwIDQzLjAxNDcgNDcuOTg1MyA0MSA0NS41IDQxSDQyLjVDNDAuMDE0NyA0MSAzOCA0My4wMTQ3IDM4IDQ1LjVWNTZIMzFDMjguNzkwOSA1NiAyNyA1NC4yMDkxIDI3IDUyVjM4LjVaIiBmaWxsPSIjMjUyNTI1Ii8+Cjwvc3ZnPgo=" alt="MiLocal" class="w-7 h-7">
+        <span data-design-text-token="button" class="font-button text-button text-light-primary">MiLocal</span>
+      </div>
+      <button data-component-id="button-skip" data-component-type="button" data-component-variant="tertiary" type="button" class="min-h-[48px] min-w-[48px] flex items-center justify-end bg-transparent text-light-text-secondary hover:text-light-on-background transition-colors duration-button-press">
+        <span data-design-text-token="secondary-action" class="font-secondary text-secondary-action">Omitir</span>
+      </button>
+    </header>
+
+    <!-- Área de Ilustración (38% - 45% vertical) -->
+    <section class="w-full flex-1 flex items-center justify-center py-gutter-md" aria-label="Ilustración editorial">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNDAgMzAwIiBmaWxsPSJub25lIj4KICA8IS0tIFN1YnRsZSBvcmdhbmljIGFic3RyYWN0IGJhY2tncm91bmQgc2hhcGUgLS0+CiAgPHBhdGggZD0iTTQ2IDE5NkMyNiAxNjQgMzggMTEwIDc0IDg4QzExMCA2NiAxNTQgNzggMTk2IDY0QzIzOCA1MCAyODYgNjQgMjk4IDEwNkMzMTAgMTQ4IDI4MiAyMDQgMjM0IDIyMkMxODYgMjQwIDY2IDIyOCA0NiAxOTZaIiBmaWxsPSIjRUJFQkVCIi8+CgogIDwhLS0gR3JvdW5kIGJhc2VsaW5lIC0tPgogIDxsaW5lIHgxPSIyOCIgeTE9IjI0OCIgeDI9IjMxMiIgeTI9IjI0OCIgc3Ryb2tlPSIjRDRENEQ0IiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CgogIDwhLS0gRG90dGVkIHJvdXRlIGZyb20gcGVyc29uIHRvd2FyZCBzaG9wcyAtLT4KICA8cGF0aCBkPSJNMTI2IDI0OEMxNDQgMjM0IDE3NiAyMzIgMjA0IDIyNkMyMjggMjIwIDI1MCAyMDggMjY0IDE5MiIgc3Ryb2tlPSIjNzM3MzczIiBzdHJva2Utd2lkdGg9IjEuNzUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iNCA1Ii8+CgogIDwhLS0gQnVpbGRpbmcgMTogQ2FmZXRlcsOtYSAobGVmdC1jZW50ZXIgYmFja2dyb3VuZCkgLS0+CiAgPGc+CiAgICA8cmVjdCB4PSI0NCIgeT0iMTM4IiB3aWR0aD0iNjYiIGhlaWdodD0iMTEwIiByeD0iNCIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNzUiLz4KICAgIDwhLS0gQXduaW5nIC0tPgogICAgPHBhdGggZD0iTTQwIDEzOEgxMTRMMTEwIDE1Mkg0NEw0MCAxMzhaIiBmaWxsPSIjRTVFNUU1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS43NSIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgPCEtLSBDb2ZmZWUgY3VwIHNpZ24gLS0+CiAgICA8cmVjdCB4PSI1NyIgeT0iMTE0IiB3aWR0aD0iNDAiIGhlaWdodD0iMjQiIHJ4PSI0IiBmaWxsPSIjRjBGMEYwIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cGF0aCBkPSJNNzEgMTIySDgxVjEyOEM4MSAxMzAuNzYxIDc4Ljc2MTQgMTMzIDc2IDEzM0M3My4yMzg2IDEzMyA3MSAxMzAuNzYxIDcxIDEyOFYxMjJaIiBmaWxsPSIjMjUyNTI1Ii8+CiAgICA8cGF0aCBkPSJNODEgMTIzLjVIODNDODQuMTA0NiAxMjMuNSA4NSAxMjQuMzk1IDg1IDEyNS41Qzg1IDEyNi42MDUgODQuMTA0NiAxMjcuNSA4MyAxMjcuNUg4MSIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPCEtLSBXaW5kb3cgJiBEb29yIC0tPgogICAgPHJlY3QgeD0iNTQiIHk9IjE2NCIgd2lkdGg9IjIyIiBoZWlnaHQ9IjI4IiByeD0iMiIgZmlsbD0iI0YwRjBGMCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iODIiIHk9IjE2NCIgd2lkdGg9IjIwIiBoZWlnaHQ9Ijg0IiByeD0iMiIgZmlsbD0iI0U1RTVFNSIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPGNpcmNsZSBjeD0iODciIGN5PSIyMDYiIHI9IjEuNSIgZmlsbD0iIzI1MjUyNSIvPgogIDwvZz4KCiAgPCEtLSBCdWlsZGluZyAyOiBUaWVuZGEgQ29tZXJjaWFsIChjZW50ZXItcmlnaHQpIC0tPgogIDxnPgogICAgPHJlY3QgeD0iMTc2IiB5PSIxMTYiIHdpZHRoPSI3NiIgaGVpZ2h0PSIxMzIiIHJ4PSI0IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS43NSIvPgogICAgPHJlY3QgeD0iMTg0IiB5PSIxMjYiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxOCIgcng9IjIiIGZpbGw9IiMyNTI1MjUiLz4KICAgIDxsaW5lIHgxPSIxOTYiIHkxPSIxMzUiIHgyPSIyMzIiIHkyPSIxMzUiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwhLS0gTGFyZ2Ugc2hvcCB3aW5kb3cgLS0+CiAgICA8cmVjdCB4PSIxODYiIHk9IjE1NiIgd2lkdGg9IjU2IiBoZWlnaHQ9IjQ0IiByeD0iMyIgZmlsbD0iI0YwRjBGMCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPGxpbmUgeDE9IjE5NCIgeTE9IjE5MCIgeDI9IjIwNiIgeTI9IjE3OCIgc3Ryb2tlPSIjQTNBM0EzIiBzdHJva2Utd2lkdGg9IjEuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8bGluZSB4MT0iMjAyIiB5MT0iMTkwIiB4Mj0iMjEwIiB5Mj0iMTgyIiBzdHJva2U9IiNBM0EzQTMiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDwhLS0gRG9vciAtLT4KICAgIDxyZWN0IHg9IjIwMCIgeT0iMjEwIiB3aWR0aD0iMjgiIGhlaWdodD0iMzgiIHJ4PSIyIiBmaWxsPSIjRTVFNUU1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPC9nPgoKICA8IS0tIEJ1aWxkaW5nIDM6IEJhcmJlcsOtYSAocmlnaHQpIC0tPgogIDxnPgogICAgPHJlY3QgeD0iMjUyIiB5PSIxNDYiIHdpZHRoPSI1MiIgaGVpZ2h0PSIxMDIiIHJ4PSI0IiBmaWxsPSIjRjdGN0Y3IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS43NSIvPgogICAgPCEtLSBCYXJiZXIgcG9sZSAtLT4KICAgIDxyZWN0IHg9IjI1OCIgeT0iMTY0IiB3aWR0aD0iMTAiIGhlaWdodD0iMjgiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8bGluZSB4MT0iMjU5IiB5MT0iMTczIiB4Mj0iMjY3IiB5Mj0iMTY5IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8bGluZSB4MT0iMjU5IiB5MT0iMTgxIiB4Mj0iMjY3IiB5Mj0iMTc3IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8bGluZSB4MT0iMjU5IiB5MT0iMTg5IiB4Mj0iMjY3IiB5Mj0iMTg1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8IS0tIERvb3IgLS0+CiAgICA8cmVjdCB4PSIyNzQiIHk9IjE5NiIgd2lkdGg9IjIyIiBoZWlnaHQ9IjUyIiByeD0iMiIgZmlsbD0iI0U1RTVFNSIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjEuNSIvPgogICAgPHJlY3QgeD0iMjc0IiB5PSIxNTgiIHdpZHRoPSIyMiIgaGVpZ2h0PSIyNiIgcng9IjIiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KICA8L2c+CgogIDwhLS0gTG9jYXRpb24gUGluIGZsb2F0aW5nIGFib3ZlIGNvbW1lcmNpYWwgem9uZSAtLT4KICA8Zz4KICAgIDxwYXRoIGQ9Ik0yMTQgNTRDMjAyLjk1NCA1NCAxOTQgNjIuOTU0MyAxOTQgNzRDMTk0IDg3LjUgMjE0IDEwNCAyMTQgMTA0QzIxNCAxMDQgMjM0IDg3LjUgMjM0IDc0QzIzNCA2Mi45NTQzIDIyNS4wNDYgNTQgMjE0IDU0WiIgZmlsbD0iIzI1MjUyNSIvPgogICAgPGNpcmNsZSBjeD0iMjE0IiBjeT0iNzQiIHI9IjciIGZpbGw9IiNGRkZGRkYiLz4KICA8L2c+CgogIDwhLS0gUHJvdGFnb25pc3Q6IENvbnRlbXBvcmFyeSBhZHVsdCB3YWxraW5nIHdoaWxlIGxvb2tpbmcgYXQgcGhvbmUgLS0+CiAgPGc+CiAgICA8IS0tIEJhY2sgbGVnIC0tPgogICAgPHBhdGggZD0iTTEyNiAxOTZMMTE0IDI0NiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjciIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPHBhdGggZD0iTTExNCAyNDZIMTA0IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICA8IS0tIEZyb250IGxlZyAtLT4KICAgIDxwYXRoIGQ9Ik0xMzYgMTk2TDE1MCAyNDYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI3IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgIDxwYXRoIGQ9Ik0xNTAgMjQ2SDE2MCIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgPCEtLSBUb3JzbyAvIE1pbmltYWxpc3QgamFja2V0IC0tPgogICAgPHBhdGggZD0iTTExNiAxNDJDMTE2IDEzMiAxMjQgMTI2IDEzNCAxMjZDMTQ0IDEyNiAxNTAgMTMyIDE1MCAxNDJMMTQ4IDE5OEgxMThMMTE2IDE0MloiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgICA8cGF0aCBkPSJNMTIwIDE0NEgxNDZWMTk4SDEyMFYxNDRaIiBmaWxsPSIjRTVFNUU1Ii8+CiAgICA8cGF0aCBkPSJNMTE2IDE0MkMxMTYgMTMyIDEyNCAxMjYgMTM0IDEyNkMxNDQgMTI2IDE1MCAxMzIgMTUwIDE0MkwxNDggMTk4SDExOEwxMTYgMTQyWiIgc3Ryb2tlPSIjMjUyNTI1IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDwhLS0gSGVhZCAmIEhhaXIgLS0+CiAgICA8Y2lyY2xlIGN4PSIxMzUiIGN5PSIxMDgiIHI9IjEyIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMiIvPgogICAgPHBhdGggZD0iTTEyMyAxMDZDMTIzIDk4IDEzMCA5MyAxMzggOTRDMTQ0IDk1IDE0OCAxMDAgMTQ3IDEwNkMxNDIgMTAzIDEzMiAxMDIgMTIzIDEwNloiIGZpbGw9IiMyNTI1MjUiLz4KICAgIDwhLS0gQXJtIGhvbGRpbmcgcGhvbmUgLS0+CiAgICA8cGF0aCBkPSJNMTM4IDE0MEwxNTQgMTU2TDE2NCAxNDgiIHN0cm9rZT0iIzI1MjUyNSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgIDwhLS0gUGhvbmUgLS0+CiAgICA8cmVjdCB4PSIxNjEiIHk9IjEzNCIgd2lkdGg9IjEyIiBoZWlnaHQ9IjIwIiByeD0iMi41IiBmaWxsPSIjMjUyNTI1IiBzdHJva2U9IiMyNTI1MjUiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgICA8cmVjdCB4PSIxNjMiIHk9IjEzNyIgd2lkdGg9IjgiIGhlaWdodD0iMTQiIHJ4PSIxIiBmaWxsPSIjRkZGRkZGIi8+CiAgPC9nPgo8L3N2Zz4K" alt="Persona caminando por una zona comercial consultando MiLocal en su teléfono" class="w-full max-w-[340px] h-auto max-h-[320px] object-contain">
+    </section>
+
+    <!-- Contenido + Progreso + Área Inferior -->
+    <footer class="w-full flex flex-col items-center gap-gutter-lg">
+      <!-- Área de Contenido -->
+      <div class="w-full max-w-[320px] mx-auto text-center flex flex-col items-center gap-3">
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="heading" class="font-heading text-heading text-light-on-background text-balance">Descubre tu zona</h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body" class="font-body text-body text-light-text-secondary text-pretty">Encuentra negocios, productos y servicios cerca de ti.</p>
+      </div>
+
+      <!-- Indicador de Progreso (Posición 1 activa) -->
+      <nav aria-label="Progreso del onboarding" class="flex items-center justify-center gap-gutter-sm">
+        <span class="w-7 h-1.5 rounded-full bg-light-primary" aria-current="step"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+        <span class="w-1.5 h-1.5 rounded-full bg-light-text-disabled"></span>
+      </nav>
+
+      <!-- Área Inferior -->
+      <div class="w-full flex flex-col items-center gap-gutter-md">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full h-[56px] px-gutter-lg rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-pressed active:bg-light-primary-pressed active:scale-[0.98] transition-transform transition-colors duration-button-press ease-button-press flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-border-active">
+          <span data-design-text-token="button" class="font-button text-button">Continuar</span>
+          <i data-lucide="arrow-right" class="w-5 h-5 stroke-[2]" aria-hidden="true"></i>
+        </button>
+
+        <button type="button" class="min-h-[48px] px-gutter-sm flex items-center justify-center bg-transparent text-light-text-secondary hover:text-light-on-background transition-colors duration-button-press">
+          <span data-design-text-token="secondary-action" class="font-secondary text-secondary-action">¿Ya tienes una cuenta? <strong class="font-semibold text-light-on-background">Inicia sesión</strong></span>
+        </button>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
